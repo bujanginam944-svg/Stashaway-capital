@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .phone-viewport {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Make sure wide tables or code blocks scroll cleanly inside the phone frame */
+  .phone-viewport table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .phone-viewport img,
+  .phone-viewport svg,
+  .phone-viewport canvas {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Adjust grid spacing and paddings inside phone mode if needed */
+  .phone-viewport .p-6 {
+    padding: 1rem !important;
+  }
+
+  .phone-viewport .p-8 {
+    padding: 1.25rem !important;
+  }
+
+  .phone-viewport .py-12 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+}
